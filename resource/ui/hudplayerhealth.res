@@ -73,38 +73,6 @@
 		"font"			"typosterReg32"
 		"fgcolor"		"White"
 	}
-		"PlayerStatusHealthValueRED"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"PlayerStatusHealthValueRED"
-		"xpos"			"35"
-		"ypos"			"30"	
-		"zpos"			"5"
-		"wide"			"100"
-		"tall"			"64"
-		"visible"		"1"
-		"enabled"		"1"
-		"labelText"		"%Health%"
-		"textAlignment"	"center"	
-		"font"			"typosterReg32"
-		"fgcolor"		"190 0 0 255"
-	}
-		"PlayerStatusHealthValueBLUE"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"PlayerStatusHealthValueBLUE"
-		"xpos"			"35"
-		"ypos"			"30"	
-		"zpos"			"7"
-		"wide"			"100"
-		"tall"			"64"
-		"visible"		"1"
-		"enabled"		"1"
-		"labelText"		"%Health%"
-		"textAlignment"	"center"	
-		"font"			"typosterReg32"
-		"fgcolor"		"0 179 60 0"
-	}
 	"PlayerStatusHealthValue2"
 	{
 		"ControlName"	"CExLabel"
